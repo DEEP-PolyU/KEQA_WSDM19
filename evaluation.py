@@ -1,4 +1,6 @@
 from collections import Counter
+
+
 def get_span(label, index2tag, type):
     span = []
     st = -1
@@ -9,8 +11,6 @@ def get_span(label, index2tag, type):
         if index2tag[label[k]][0] == 'I' and flag == False:
             flag = True
             st = k
-            if type:
-                tag.append(index2tag[label[k]][2:])
         if index2tag[label[k]][0] == 'I' and flag == True:
             if type:
                 tag.append(index2tag[label[k]][2:])
@@ -76,7 +76,7 @@ def evaluation(gold, pred, index2tag, type):
 def get_names_for_entities(namespath):
     print("getting names map...")
     names = {}
-    with open(namespath, 'r') as f:
+    with open(namespath, encoding='utf-8') as f:
         for i, line in enumerate(f):
             items = line.strip().split("\t")
             if len(items) != 2:

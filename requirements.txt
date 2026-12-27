@@ -1,6 +1,5 @@
-fuzzywuzzy>=0.16.0
-scikit-learn>=0.19.1
-torchtext==0.3.1
-nltk>=3.3
-torch==0.4.1
-numpy>=1.12.1
+# Standard CPython 3.14.5
+numpy==2.5.5
+torch==2.15.0
+nltk==3.10.4
+fuzzywuzzy==0.18.0
