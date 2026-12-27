@@ -3,3 +3,7 @@ data.zip
 data/
 preprocess/
 .idea/
+__pycache__/
+*.py[cod]
+.venv/
+KGembed.zip
